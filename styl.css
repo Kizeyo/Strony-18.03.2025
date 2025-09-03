@@ -1,0 +1,50 @@
+*{
+	box-sizing: border-box;
+	/*ta gwiazdka oznacza wszystkie bloki 
+	w ca³ym html'u*/
+}
+html{
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	
+}
+body{
+	width:1200px;
+	margin:0 auto;
+}
+#lem{
+	float:left;
+}
+#naglowek{
+	background-color: hsl(300, 80%, 80%);
+	padding: 10px;
+	text-align: center;
+}
+#lewa{
+	background-color: hsl(200, 80%, 80%);
+	width:200px;
+	float: left;
+	height:500px;
+	padding:5px;
+	/*box-sizing: border-box;*/
+}
+#srodek{
+	background-color: hsl(140, 80%, 80%);
+	width:800px;
+	float: left;
+	height:500px;
+	overflow: auto;
+	padding:5px;
+	/*box-sizing: border-box;*/
+}
+#prawa{
+	background-color: hsl(40, 80%, 80%);
+	width:200px;
+	float:right;
+	height: 500px;
+	padding:5px;
+	/*box-sizing: border-box;*/
+}
+#stopka{
+	background-color: hsl(270, 80%, 80%);
+	clear:both;
+}
